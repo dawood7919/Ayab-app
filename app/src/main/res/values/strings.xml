@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="ar">
+    <string name="app_name" translatable="false">Ayab</string>
+    <string name="demo_label" translatable="false">Demo</string>
+    <string name="demo_description">نسخة تجريبية ببيانات وهمية</string>
+
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_order">طلب جديد</string>
+    <string name="tab_files">الملفات</string>
+    <string name="tab_activity">المتابعة</string>
+
+    <string name="status_waiting">بانتظار الإرسال</string>
+    <string name="status_sent">قيد التأكيد</string>
+    <string name="status_confirmed">مؤكَّد</string>
+    <string name="status_delivered">تم التسليم</string>
+
+    <string name="tower_1">البرج 1</string>
+    <string name="tower_2">البرج 2</string>
+    <string name="cancel">إلغاء</string>
+    <string name="close">إغلاق</string>
+    <string name="back">رجوع</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="error_generic">تعذّر إتمام العملية. لم يتغيّر شيء، حاول مرة أخرى.</string>
+    <string name="load_failed">تعذّر تحميل البيانات.</string>
+    <string name="quantity_with_unit">%1$s %2$s</string>
+    <string name="needed_on">مطلوب %1$s</string>
+
+    <plurals name="requisitions">
+        <item quantity="zero">لا طلبات</item>
+        <item quantity="one">طلب واحد</item>
+        <item quantity="two">طلبان</item>
+        <item quantity="few">%d طلبات</item>
+        <item quantity="many">%d طلبًا</item>
+        <item quantity="other">%d طلب</item>
+    </plurals>
+    <plurals name="levels">
+        <item quantity="zero">لا أدوار</item>
+        <item quantity="one">دور واحد</item>
+        <item quantity="two">دوران</item>
+        <item quantity="few">%d أدوار</item>
+        <item quantity="many">%d دورًا</item>
+        <item quantity="other">%d دور</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="zero">لا ملفات</item>
+        <item quantity="one">ملف واحد</item>
+        <item quantity="two">ملفان</item>
+        <item quantity="few">%d ملفات</item>
+        <item quantity="many">%d ملفًا</item>
+        <item quantity="other">%d ملف</item>
+    </plurals>
+
+    <!-- Home -->
+    <string name="home_title">طلبيات الموقع</string>
+    <string name="waiting_card_title">بانتظار الإرسال للتأكيد</string>
+    <string name="waiting_card_empty">لا توجد طلبات بانتظار الإرسال</string>
+    <string name="review_and_send">مراجعة وإرسال للتأكيد</string>
+    <string name="quick_order">طلب جديد</string>
+    <string name="quick_files">الملفات</string>
+    <string name="quick_photo">صورة موقع</string>
+    <string name="draft_title">لديك طلب لم يُرسل</string>
+    <string name="draft_continue">متابعة المسودة</string>
+    <string name="recent_title">أحدث الطلبات</string>
+    <string name="confirm_sheet_title">إرسال للتأكيد</string>
+    <string name="confirm_sheet_body">ستُرسل كل الطلبات التالية معًا. راجعها قبل التأكيد.</string>
+    <plurals name="confirm_send">
+        <item quantity="zero">لا طلبات للإرسال</item>
+        <item quantity="one">تأكيد إرسال طلب واحد</item>
+        <item quantity="two">تأكيد إرسال طلبين</item>
+        <item quantity="few">تأكيد إرسال %d طلبات</item>
+        <item quantity="many">تأكيد إرسال %d طلبًا</item>
+        <item quantity="other">تأكيد إرسال %d طلب</item>
+    </plurals>
+    <string name="sending">جارٍ الإرسال…</string>
+    <string name="sent_to_confirm">أُرسلت الطلبات للتأكيد (محاكاة)</string>
+    <string name="waiting_changed">تغيّرت القائمة قبل الإرسال. راجعها مرة أخرى.</string>
+    <string name="photo_title">صورة الموقع</string>
+    <string name="photo_body">معاينة فقط. النسخة التجريبية لا تحفظ الصورة ولا ترفعها.</string>
+    <string name="photo_retake">التقاط صورة أخرى</string>
+    <string name="photo_no_camera">لا يوجد تطبيق كاميرا على هذا الجهاز.</string>
+
+    <!-- New order -->
+    <string name="step_item">المادة</string>
+    <string name="step_levels">الأدوار</string>
+    <string name="step_details">الكميات</string>
+    <string name="step_of">الخطوة %1$d من 3</string>
+    <string name="search_items">ابحث بالاسم أو الكود</string>
+    <string name="favourites">المفضلة</string>
+    <string name="all_items">كل المواد</string>
+    <string name="no_results">لا نتائج لـ «%1$s»</string>
+    <string name="no_results_hint">جرّب جزءًا من الاسم أو الكود.</string>
+    <string name="clear_search">مسح البحث</string>
+    <string name="add_favourite">إضافة %1$s إلى المفضلة</string>
+    <string name="remove_favourite">إزالة %1$s من المفضلة</string>
+    <string name="next_levels">اختيار الأدوار</string>
+    <string name="next_quantities">تحديد الكميات</string>
+    <string name="pick_item_first">اختر مادة للمتابعة</string>
+    <string name="pick_level_first">اضغط على دور لاختياره</string>
+    <string name="tower_hint">اضغط على الدور لاختياره، واضغط مطولًا لاختيار كل ما بينه وبين آخر دور لمسته.</string>
+    <string name="range_action">اختيار المدى حتى هذا الدور</string>
+    <string name="clear_tower">إلغاء اختيار البرج</string>
+    <string name="quantity_all">نفس الكمية لكل الأدوار</string>
+    <string name="quantity_increase">زيادة %1$s</string>
+    <string name="quantity_decrease">إنقاص %1$s</string>
+    <string name="quantity_of">كمية %1$s</string>
+    <string name="remove_level">إزالة %1$s</string>
+    <string name="date_title">تاريخ التوريد</string>
+    <string name="date_today">اليوم</string>
+    <string name="date_tomorrow">غدًا</string>
+    <string name="date_pick">تاريخ آخر</string>
+    <string name="date_choose">اختيار</string>
+    <string name="remarks_title">ملاحظات</string>
+    <string name="remarks_hint">مثال: التسليم صباحًا</string>
+    <string name="remarks_none">بدون ملاحظات</string>
+    <string name="review_order">مراجعة الطلب</string>
+    <string name="review_title">مراجعة الطلب</string>
+    <string name="total">الإجمالي</string>
+    <string name="send_order">إرسال الطلب</string>
+    <string name="edit_order">تعديل</string>
+    <string name="problem_item">اختر المادة</string>
+    <string name="problem_levels">اختر دورًا واحدًا على الأقل</string>
+    <string name="problem_date">حدّد تاريخ التوريد</string>
+    <string name="problem_date_past">التاريخ المحفوظ مضى، اختر تاريخًا جديدًا</string>
+    <string name="discard_draft">حذف المسودة</string>
+    <string name="discard_question">حذف هذه المسودة؟</string>
+    <string name="discard_body">ستُحذف المادة والأدوار والكميات التي اخترتها.</string>
+    <string name="sent_title">أُضيف الطلب</string>
+    <string name="sent_body">الطلب الآن ضمن القائمة المنتظرة. أرسله للتأكيد من الشاشة الرئيسية.</string>
+    <string name="sent_home">إلى الرئيسية</string>
+    <string name="sent_track">متابعة الطلب</string>
+    <string name="sent_another">طلب آخر</string>
+
+    <!-- Files -->
+    <string name="search_files">ابحث في كل الملفات</string>
+    <string name="file_revision">المراجعة</string>
+    <string name="file_updated">آخر تحديث</string>
+    <string name="file_size">الحجم</string>
+    <string name="file_folder">المجلد</string>
+    <string name="file_demo_body">رسم توضيحي فقط. لا يوجد ملف حقيقي في النسخة التجريبية.</string>
+    <string name="size_kb">%1$s ك.ب</string>
+    <string name="size_mb">%1$s م.ب</string>
+
+    <!-- Activity -->
+    <string name="progress_title">مراحل الطلب</string>
+    <string name="chat_title">المحادثة</string>
+    <string name="choose_requisition">الطلب المعروض</string>
+    <string name="step_created">تم إنشاء الطلب</string>
+    <string name="step_sent">الإرسال للتأكيد</string>
+    <string name="step_confirmed">تأكيد الطلب</string>
+    <string name="step_delivered">الاستلام في الموقع</string>
+    <string name="step_done">تم</string>
+    <string name="step_current">المرحلة الحالية</string>
+    <string name="step_upcoming">لم تبدأ</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="question_quantities">هل الكميات والأدوار صحيحة؟</string>
+    <string name="question_arrived">هل وصلت المواد إلى الموقع؟</string>
+    <string name="activity_waiting_hint">أرسل الطلب للتأكيد من الشاشة الرئيسية لبدء المتابعة.</string>
+</resources>
